@@ -35,10 +35,9 @@
 
 :root{
     --textcolor: #000000;
-    --bgcolor:gray;
-    --btnmaincolor: rgb(233, 179, 179);
-    --btnmaincolor: rgb(218, 41, 41);
-    --btnbordercolor: gray;
+    --bgcolor:rgb(255, 255, 255);
+    --btnmaincolor: rgb(110, 95, 95);
+    --btnbordercolor: rgb(92, 91, 91);
 }
 header p{
     font-size: 34px;
