@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.naturacont{
+    width: 800px;
+    margin: 50px auto;
+}
+.btn{
+    width: 150px;
+    padding: 16px;
+    background-color: var(--btnmaincolor);
+    border-radius: 5px;
+    border: 1px solid var(--btnbordercolor);
+    text-align: center;
+}
+.btn:hover{
+    cursor:pointer;
+    background-color: rgb(166, 169, 172);
+}
+.universali{
+    width: 800px;
+    margin: 50px auto;
+}
+
+:root{
+    --textcolor: #000000;
+    --bgcolor:gray;
+    --btnmaincolor: rgb(233, 179, 179);
+    --btnmaincolor: rgb(218, 41, 41);
+    --btnbordercolor: gray;
+}
+header p{
+    font-size: 34px;
+    text-align: right;
+    padding: 30px;
+    color: var(--textcolor);
+}
+body{
+    background-color: var(--bgcolor);
+}
